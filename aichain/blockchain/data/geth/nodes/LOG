@@ -1,0 +1,9 @@
+=============== Apr 26, 2026 (CDT) ===============
+19:07:32.850491 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+19:07:32.860643 db@open opening
+19:07:32.862773 version@stat F·[] S·0B[] Sc·[]
+19:07:32.865487 db@janitor F·2 G·0
+19:07:32.865487 db@open done T·4.8436ms
+=============== Apr 27, 2026 (CDT) ===============
+10:24:55.266915 db@close closing
+10:24:55.269503 db@close done T·2.0114ms
